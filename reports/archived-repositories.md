@@ -4,20 +4,37 @@ Generated: 2026-12-22
 
 ## Summary
 
-- Archived repositories: **134**
-- Archived personal repositories: **7**
+- Archived repositories: **151**
+- Archived personal repositories: **24**
 - Archived forks: **127**
 - Active repositories in this organization: **1** (.github)
 
-## Archived personal repositories (7)
+## Archived personal repositories (24)
 
+- [api-cache-proxy](https://github.com/balupton-archive/api-cache-proxy) — UNSUPPORTED: A proxy for the APIs that will cache the results the best it can to avoid rate limits
+- [astro-cfpages-esbuild-resolution-bug](https://github.com/balupton-archive/astro-cfpages-esbuild-resolution-bug) — https://github.com/cloudflare/workers-sdk/issues/2805
 - [atom-semicolons](https://github.com/balupton-archive/atom-semicolons) — Atom package that allows you to remove unnecessary semicolons (while keeping necessary semicolons) in JavaScript files
+- [babel-extend-native-class-issue](https://github.com/balupton-archive/babel-extend-native-class-issue) — Babel fails to extend native classes
+- [backbone-instanceof-bug](https://github.com/balupton-archive/backbone-instanceof-bug) — Showcases backbone.js `instanceof` bug with cross-module backbone.js includes
 - [ember-cli-blog](https://github.com/balupton-archive/ember-cli-blog) — Tom Dale's blog example updated for the Ember CLI
+- [errlop-issue-2](https://github.com/balupton-archive/errlop-issue-2)
 - [es6-javascript-class-interop](https://github.com/balupton-archive/es6-javascript-class-interop) — Do ES6 classes classes play nicely with ES5 and CoffeeScript Classes?
+- [eslint-issue-import-extensions](https://github.com/balupton-archive/eslint-issue-import-extensions) — import/extensions doesn't seem to work
+- [foam-kb](https://github.com/balupton-archive/foam-kb) (private)
+- [is-ember-ready-yet](https://github.com/balupton-archive/is-ember-ready-yet) — Can you move to ember yet? A repo of hitches you could run into.
 - [javascript-can-do-what](https://github.com/balupton-archive/javascript-can-do-what) — Talk: JavaScript can do WHAT?!
 - [littlesnitch-filters](https://github.com/balupton-archive/littlesnitch-filters) — Blocklist for inserting into Little Snitch for the purpose of tracker, malware, and ad blocking. Replaced by https://github.com/bevry-labs/filters
+- [neuralink](https://github.com/balupton-archive/neuralink) (private)
+- [nextjs-typescript-3.8-syntax](https://github.com/balupton-archive/nextjs-typescript-3.8-syntax) — Example repo to show that Next.js currently doesn't support TypeScript 3.8 syntax
+- [node-globals](https://github.com/balupton-archive/node-globals) — Repo to showcase that node.js suffers from global leaks just like the browser does - was a surprise to me
+- [node-vm-require-cache-issue](https://github.com/balupton-archive/node-vm-require-cache-issue) — The require cache is shared between VMs and the parent
+- [onepercentdev](https://github.com/balupton-archive/onepercentdev) — Contribute 1% of your revenue back to the open source projects and people that make it possible.
+- [readme-rounded-images](https://github.com/balupton-archive/readme-rounded-images) — test repo
 - [stencil-ssr-on-zeit-now](https://github.com/balupton-archive/stencil-ssr-on-zeit-now) — Proof of concept, that is broken due to https://github.com/ionic-team/stencil/issues/1036
 - [sublime-settings](https://github.com/balupton-archive/sublime-settings) — Benjamin Lupton's Sublime Text Settings
+- [sync-async-parallel](https://github.com/balupton-archive/sync-async-parallel) — Experiment to find out if synchronous calls block parallel tasks. TLDR; they do
+- [typescript-consume-jsdoc](https://github.com/balupton-archive/typescript-consume-jsdoc) — https://github.com/Microsoft/TypeScript/issues/29056
+- [typescript-typedef-object-issue](https://github.com/balupton-archive/typescript-typedef-object-issue) — example repository
 
 ## Archived forks (127)
 
@@ -52,7 +69,7 @@ Generated: 2026-12-22
 - [docpad-plugin-nodesass](https://github.com/balupton-archive/docpad-plugin-nodesass) — Adds support for the SASS and SCSS CSS pre-processors to DocPad, using node-sass
 - [docs](https://github.com/balupton-archive/docs) — The MongoDB Documentation Project Source.
 - [docs-1](https://github.com/balupton-archive/docs-1) — Documentation of ZEIT Now and other services
-- [docs-2](https://github.com/balupton-archive/docs-2) — Documentation repository for all Textile projects ­ƒôÜ
+- [docs-2](https://github.com/balupton-archive/docs-2) — Documentation repository for all Textile projects 📚
 - [docs-3](https://github.com/balupton-archive/docs-3) — deploys to docs.tea.xyz
 - [doctrine1](https://github.com/balupton-archive/doctrine1) — Doctrine 1 Object Relational Mapper
 - [elide-js](https://github.com/balupton-archive/elide-js) — Elide is a library that makes it easy to talk to a JSON API compliant backend.
@@ -68,7 +85,7 @@ Generated: 2026-12-22
 - [gekko](https://github.com/balupton-archive/gekko) — A bitcoin trading bot written in node - https://gekko.wizb.it/
 - [git-diff](https://github.com/balupton-archive/git-diff) — Diff markers in Atom's gutter
 - [glab](https://github.com/balupton-archive/glab) — An open-source GitLab command line tool bringing GitLab's cool features to your command line
-- [got](https://github.com/balupton-archive/got) — Got: Simple golang package and CLI tool to download large files faster ­ƒÅâ than cURL and Wget!
+- [got](https://github.com/balupton-archive/got) — Got: Simple golang package and CLI tool to download large files faster 🏃 than cURL and Wget!
 - [guides](https://github.com/balupton-archive/guides) — The source for http://guides.emberjs.com
 - [h](https://github.com/balupton-archive/h) — The Internet, peer reviewed.
 - [heroku-buildpack-git](https://github.com/balupton-archive/heroku-buildpack-git)
@@ -113,7 +130,7 @@ Generated: 2026-12-22
 - [patchwork](https://github.com/balupton-archive/patchwork) — p2p social sharing
 - [plex_av1_tvos](https://github.com/balupton-archive/plex_av1_tvos) — Plex tvOS AV1 Client Profile
 - [plex-imdb-ratings](https://github.com/balupton-archive/plex-imdb-ratings)
-- [polaris-react](https://github.com/balupton-archive/polaris-react) — ShopifyÔÇÖs product component library
+- [polaris-react](https://github.com/balupton-archive/polaris-react) — Shopify’s product component library
 - [polygott](https://github.com/balupton-archive/polygott) — Base Docker image for the Repl.it evaluation server
 - [pwt.datepicker](https://github.com/balupton-archive/pwt.datepicker) — Javascript jalali calendar capable datepicker widget
 - [react-ios-switch](https://github.com/balupton-archive/react-ios-switch) — React switch component http://clariussystems.github.io/react-ios-switch
@@ -130,17 +147,17 @@ Generated: 2026-12-22
 - [socket.io](https://github.com/balupton-archive/socket.io) — Realtime application framework for Node.JS, with HTML5 WebSockets and cross-browser fallbacks support.
 - [static-site-generators](https://github.com/balupton-archive/static-site-generators) — A mini-review of static site generators
 - [Static-Site-Generators-1](https://github.com/balupton-archive/Static-Site-Generators-1) — A definitive list of tools for generating static websites.
-- [stemn-frontend](https://github.com/balupton-archive/stemn-frontend) — ­ƒöº Source code for the Stemn Website and Desktop app
+- [stemn-frontend](https://github.com/balupton-archive/stemn-frontend) — 🔧 Source code for the Stemn Website and Desktop app
 - [stylus](https://github.com/balupton-archive/stylus) — Expressive, robust, feature-rich CSS language built for nodejs
 - [superlogin](https://github.com/balupton-archive/superlogin) — Powerful authentication for APIs and single page apps using the CouchDB ecosystem which supports a variety of providers.
 - [systemjs](https://github.com/balupton-archive/systemjs) — Universal dynamic module loader
-- [thanks](https://github.com/balupton-archive/thanks) — ­ƒÖî Give thanks to the open source maintainers you depend on! Ô£¿
+- [thanks](https://github.com/balupton-archive/thanks) — 🙌 Give thanks to the open source maintainers you depend on! ✨
 - [the-mason-jar](https://github.com/balupton-archive/the-mason-jar) — Home-crafted, open-source cocktails & accoutrements.
 - [to-typescript](https://github.com/balupton-archive/to-typescript) — VS Code extension to convert JavaScript and CoffeeScript to TypeScript
 - [tomahawk](https://github.com/balupton-archive/tomahawk) — Tomahawk, the social music player app (Qt / C++)
 - [tracing-framework](https://github.com/balupton-archive/tracing-framework) — Web Tracing Framework libraries and extensions.
 - [travis-api](https://github.com/balupton-archive/travis-api) — The public Travis API
-- [trpc](https://github.com/balupton-archive/trpc) — ­ƒºÖÔÇìÔÖÇ´©Å  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. 
+- [trpc](https://github.com/balupton-archive/trpc) — 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. 
 - [vault](https://github.com/balupton-archive/vault) — A tool for secrets management, encryption as a service, and privileged access management
 - [vscode-theme-onelight](https://github.com/balupton-archive/vscode-theme-onelight) — VSCode Theme based on Atom's One Light theme
 - [welcome](https://github.com/balupton-archive/welcome) — Information on the GitHub maintainer community

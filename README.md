@@ -5,6 +5,7 @@ This repository hosts the organization profile and maintenance materials for [`b
 ## Archive state
 
 - Archived repositories are read-only. They stay readable and cloneable, and keep their history, releases, tags, and issue records.
+- Do not apply automated base-file sync commits to archived repositories. Preserve their existing history and do not artificially bump their timestamps.
 - GitHub redirects old repository URLs after a transfer. Do not delete an archived repository when it is the only surviving copy of a rewritten, reset, or deleted origin, or when it contains unique commits.
 - Keep repository replacement references in the archived repository description.
 - Keep [`profile/README.md`](./profile/README.md), [`README.md`](./README.md), and [`reports/`](./reports) aligned when the archive state changes.

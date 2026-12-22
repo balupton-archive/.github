@@ -4,9 +4,9 @@ Generated: 2026-12-22
 
 ## Current state
 
-- `balupton-archive` holds **134 archived repositories**: **127 archived forks** and **7 archived personal repositories**.
+- `balupton-archive` holds **151 archived repositories**: **127 archived forks** and **24 archived personal repositories**.
 - The active repository in this organization is [`balupton-archive/.github`](https://github.com/balupton-archive/.github), which hosts the organization profile and archive maintenance documentation.
-- `balupton` retains **34 repositories**: **33 non-fork repositories** (including 7 private repositories) and **1 fork**, [`balupton/developer-community-projects`](https://github.com/balupton/developer-community-projects).
+- `balupton` retains **17 repositories**: **16 non-fork repositories** (including 5 private repositories) and **1 fork**, [`balupton/developer-community-projects`](https://github.com/balupton/developer-community-projects).
 - `balupton/developer-community-projects` is retained because it has an open PR: [`1Password/developer-community-projects#37`](https://github.com/1Password/developer-community-projects/pull/37).
 
 ## Archival records and missing origins
@@ -18,6 +18,7 @@ Generated: 2026-12-22
 
 ## Migration notes
 
+- The automated base-file sync commits added on 2026-12-22 were removed from archived repositories so their histories were not artificially bumped. The affected repositories were `astro-cfpages-esbuild-resolution-bug`, `errlop-issue-2`, `es6-javascript-class-interop`, `eslint-issue-import-extensions`, `littlesnitch-filters`, and `typescript-consume-jsdoc`.
 - [`balupton-archive/littlesnitch-filters`](https://github.com/balupton-archive/littlesnitch-filters) names [`bevry-labs/filters`](https://github.com/bevry-labs/filters) as its replacement in the repository description.
 - `balupton/desert-ant-cli` and `balupton/desert-ant-core` were archived after Desert Ant implemented their own kernels and runtime rather than the LiteRT contribution.
   - [`Desert-Ant-Labs/desert-ant-cli#14`](https://github.com/Desert-Ant-Labs/desert-ant-cli/pull/14) is closed.
