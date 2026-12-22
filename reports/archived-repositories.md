@@ -1,0 +1,150 @@
+# Archived repositories
+
+Generated: 2026-12-22
+
+## Summary
+
+- Archived repositories: **134**
+- Archived personal repositories: **7**
+- Archived forks: **127**
+- Active repositories in this organization: **1** (.github)
+
+## Archived personal repositories (7)
+
+- [atom-semicolons](https://github.com/balupton-archive/atom-semicolons) — Atom package that allows you to remove unnecessary semicolons (while keeping necessary semicolons) in JavaScript files
+- [ember-cli-blog](https://github.com/balupton-archive/ember-cli-blog) — Tom Dale's blog example updated for the Ember CLI
+- [es6-javascript-class-interop](https://github.com/balupton-archive/es6-javascript-class-interop) — Do ES6 classes classes play nicely with ES5 and CoffeeScript Classes?
+- [javascript-can-do-what](https://github.com/balupton-archive/javascript-can-do-what) — Talk: JavaScript can do WHAT?!
+- [littlesnitch-filters](https://github.com/balupton-archive/littlesnitch-filters) — Blocklist for inserting into Little Snitch for the purpose of tracker, malware, and ad blocking. Replaced by https://github.com/bevry-labs/filters
+- [stencil-ssr-on-zeit-now](https://github.com/balupton-archive/stencil-ssr-on-zeit-now) — Proof of concept, that is broken due to https://github.com/ionic-team/stencil/issues/1036
+- [sublime-settings](https://github.com/balupton-archive/sublime-settings) — Benjamin Lupton's Sublime Text Settings
+
+## Archived forks (127)
+
+- [ajax-pagination](https://github.com/balupton-archive/ajax-pagination) — There are many implementations of AJAX pagination out there. There is only 1 right way. This is that way.
+- [akashacms](https://github.com/balupton-archive/akashacms) — A content management system tool-suite to generate static websites, written in Node.js
+- [apex-ui-slim](https://github.com/balupton-archive/apex-ui-slim) — Apex monochrome Atom theme UI (slim variant)
+- [apmyx-gui](https://github.com/balupton-archive/apmyx-gui) — A python-qt based apple music downloader. Telegram: https://t.me/apmyx
+- [awesome-deno](https://github.com/balupton-archive/awesome-deno) — Curated list of awesome things related to Deno
+- [awesome-nodejs](https://github.com/balupton-archive/awesome-nodejs) — A curated list of delightful Node.js packages and resources.
+- [awssum](https://github.com/balupton-archive/awssum) — Node.js modules for talking to lots of Web Service APIs.
+- [babel.github.io](https://github.com/balupton-archive/babel.github.io) — :globe_with_meridians: The Babel documentation website
+- [backbone](https://github.com/balupton-archive/backbone) — Give your JS App some Backbone with Models, Views, Collections, and Events
+- [Br4ckets-Theme](https://github.com/balupton-archive/Br4ckets-Theme) — A Sublime Text 2/3 Theme inspired by the Brackets Editor Default Color Scheme.
+- [brackets](https://github.com/balupton-archive/brackets)
+- [brave-browser](https://github.com/balupton-archive/brave-browser) — Next generation Brave browser for macOS, Windows, Linux, and eventually Android
+- [cac](https://github.com/balupton-archive/cac) — Simple yet powerful framework for building command-line interface.
+- [chai](https://github.com/balupton-archive/chai) — BDD / TDD assertion framework for node.js and the browser that can be paired with any testing framework.
+- [cloud9](https://github.com/balupton-archive/cloud9) — Cloud9 IDE - Your code anywhere, anytime. Open Source Javascript IDE.
+- [coffeekup](https://github.com/balupton-archive/coffeekup) — Markup as CoffeeScript.
+- [commander.js](https://github.com/balupton-archive/commander.js) — node.js command-line interfaces made easy
+- [conf-boilerplate](https://github.com/balupton-archive/conf-boilerplate) — The easiest way to create websites for conference/events
+- [conventional-changelog-core](https://github.com/balupton-archive/conventional-changelog-core) — conventional-changelog core
+- [cson-parser](https://github.com/balupton-archive/cson-parser) — Simple & safe CSON parser
+- [csv](https://github.com/balupton-archive/csv) — CSV data manipulation made easy in PHP
+- [deno](https://github.com/balupton-archive/deno) — A secure JavaScript and TypeScript runtime
+- [deno_lint](https://github.com/balupton-archive/deno_lint) — Blazing fast linter for JavaScript and TypeScript written in Rust
+- [desert-ant-cli](https://github.com/balupton-archive/desert-ant-cli) — Run Desert Ant Labs on-device models from the terminal.
+- [desert-ant-core](https://github.com/balupton-archive/desert-ant-core) — On-device AI SDKs for iOS, macOS, Android, and the web. Small, focused models that run fully offline in Swift, Kotlin, and JavaScript with Core ML, LiteRT, and WebAssembly.
+- [devdocs](https://github.com/balupton-archive/devdocs) — API Documentation Browser
+- [discourse](https://github.com/balupton-archive/discourse) — A platform for community discussion. Free, open, simple.
+- [docpad-plugin-dce](https://github.com/balupton-archive/docpad-plugin-dce) — Simple WYSIWYG style editor interface for DocPad Collections
+- [docpad-plugin-nodesass](https://github.com/balupton-archive/docpad-plugin-nodesass) — Adds support for the SASS and SCSS CSS pre-processors to DocPad, using node-sass
+- [docs](https://github.com/balupton-archive/docs) — The MongoDB Documentation Project Source.
+- [docs-1](https://github.com/balupton-archive/docs-1) — Documentation of ZEIT Now and other services
+- [docs-2](https://github.com/balupton-archive/docs-2) — Documentation repository for all Textile projects ­ƒôÜ
+- [docs-3](https://github.com/balupton-archive/docs-3) — deploys to docs.tea.xyz
+- [doctrine1](https://github.com/balupton-archive/doctrine1) — Doctrine 1 Object Relational Mapper
+- [elide-js](https://github.com/balupton-archive/elide-js) — Elide is a library that makes it easy to talk to a JSON API compliant backend.
+- [ember-cli-pagination](https://github.com/balupton-archive/ember-cli-pagination) — Pagination Addon for Ember CLI
+- [ember-website](https://github.com/balupton-archive/ember-website) — Source for emberjs.com
+- [eslint.github.io](https://github.com/balupton-archive/eslint.github.io) — ESLint web site
+- [exo](https://github.com/balupton-archive/exo) — A process manager & log viewer for dev
+- [fabmodules-html5](https://github.com/balupton-archive/fabmodules-html5) — Fork of HTML5 Fab Modules by Neil Gershenfeld
+- [fela](https://github.com/balupton-archive/fela) — Universal, Dynamic & High-Performance Styling in JavaScript
+- [flow](https://github.com/balupton-archive/flow) — Adds static typing to JavaScript to improve developer productivity and code quality.
+- [foundation](https://github.com/balupton-archive/foundation) — The official website of BrazilJS Foundation
+- [Garoozis](https://github.com/balupton-archive/Garoozis) — A .net blog and website generator using Razor templates to generate static html pages.  Publish your site on Amazon S3.  Also comes with its own dev server.
+- [gekko](https://github.com/balupton-archive/gekko) — A bitcoin trading bot written in node - https://gekko.wizb.it/
+- [git-diff](https://github.com/balupton-archive/git-diff) — Diff markers in Atom's gutter
+- [glab](https://github.com/balupton-archive/glab) — An open-source GitLab command line tool bringing GitLab's cool features to your command line
+- [got](https://github.com/balupton-archive/got) — Got: Simple golang package and CLI tool to download large files faster ­ƒÅâ than cURL and Wget!
+- [guides](https://github.com/balupton-archive/guides) — The source for http://guides.emberjs.com
+- [h](https://github.com/balupton-archive/h) — The Internet, peer reviewed.
+- [heroku-buildpack-git](https://github.com/balupton-archive/heroku-buildpack-git)
+- [highland](https://github.com/balupton-archive/highland) — The high-level streams library for Node.js and the browser
+- [homebrew-cask](https://github.com/balupton-archive/homebrew-cask) — a CLI workflow for the administration of Mac applications distributed as binaries
+- [homebrew-fonts](https://github.com/balupton-archive/homebrew-fonts) — font Casks for the homebrew-cask project
+- [html2coffeekup](https://github.com/balupton-archive/html2coffeekup) — Converts HTML to Coffeekup markup
+- [html5please](https://github.com/balupton-archive/html5please) — Graded Feature Support
+- [jquery](https://github.com/balupton-archive/jquery) — jQuery JavaScript Library
+- [js2coffee](https://github.com/balupton-archive/js2coffee) — JavaScript to CoffeeScript written in CoffeeScript.
+- [less.js](https://github.com/balupton-archive/less.js) — Leaner CSS, in your browser.
+- [life-api](https://github.com/balupton-archive/life-api) — life is a WIP
+- [linter-eslint](https://github.com/balupton-archive/linter-eslint) — ESLint plugin for Atom Linter
+- [linter-flow](https://github.com/balupton-archive/linter-flow) — Atom Linter for Facebook's Flow typechecker
+- [magnetfinder](https://github.com/balupton-archive/magnetfinder) — Multi-threaded CLI torrent scraper for displaying searched for magnet links; tailored for use with plex & ssh.
+- [MarkdownEditing](https://github.com/balupton-archive/MarkdownEditing) — The humble beginnings of a better Markdown editing package for Sublime Text 2 (Currently OS X-only)
+- [marko](https://github.com/balupton-archive/marko) — A friendly (and fast!) UI library from eBay that makes building web apps fun
+- [mentors](https://github.com/balupton-archive/mentors) — Building up the node community through mentoring
+- [microjs.com](https://github.com/balupton-archive/microjs.com) — Fantastic Micro-Frameworks and Micro-Libraries for Fun and Profit!
+- [minimal-react](https://github.com/balupton-archive/minimal-react) — React starter kit that is more minimal than essential
+- [mkdocs](https://github.com/balupton-archive/mkdocs) — Project documentation with Markdown.
+- [momentjs.com](https://github.com/balupton-archive/momentjs.com) — The website for momentjs
+- [neompd](https://github.com/balupton-archive/neompd) — Myplanet site revamp
+- [newww](https://github.com/balupton-archive/newww) — The npm website
+- [newww-1](https://github.com/balupton-archive/newww-1) — The npm website
+- [next-plugins](https://github.com/balupton-archive/next-plugins) — Official Next.js plugins
+- [next.js](https://github.com/balupton-archive/next.js) — Framework for server-rendered React apps
+- [node](https://github.com/balupton-archive/node) — evented I/O for v8 javascript
+- [node_mailer](https://github.com/balupton-archive/node_mailer) — send emails from node.js to a smtp server, simple as cake
+- [node-1](https://github.com/balupton-archive/node-1) — Node.js JavaScript runtime :sparkles::turtle::rocket::sparkles:
+- [node-browserify](https://github.com/balupton-archive/node-browserify) — browser-side require() the node.js way
+- [node-firestore-backup](https://github.com/balupton-archive/node-firestore-backup) — Google Firebase Firestore backup tool
+- [node-sass](https://github.com/balupton-archive/node-sass) — Node.js bindings to libsass
+- [noflo-ui](https://github.com/balupton-archive/noflo-ui) — NoFlo Development Environment
+- [now](https://github.com/balupton-archive/now) — NowJS makes it easy to build real-time web apps using JavaScript
+- [now-desktop](https://github.com/balupton-archive/now-desktop) — The native application for Now
+- [npm-police](https://github.com/balupton-archive/npm-police) — policing the dependency packages versions
+- [nushell](https://github.com/balupton-archive/nushell) — A new type of shell
+- [opencompany.github.io](https://github.com/balupton-archive/opencompany.github.io) — The Open Company Initiative
+- [package-maintenance](https://github.com/balupton-archive/package-maintenance) — Repository for work for discussion of helping with maintenance of key packages in the ecosystem.
+- [packs-sdk](https://github.com/balupton-archive/packs-sdk) — SDK for Coda Packs
+- [patchwork](https://github.com/balupton-archive/patchwork) — p2p social sharing
+- [plex_av1_tvos](https://github.com/balupton-archive/plex_av1_tvos) — Plex tvOS AV1 Client Profile
+- [plex-imdb-ratings](https://github.com/balupton-archive/plex-imdb-ratings)
+- [polaris-react](https://github.com/balupton-archive/polaris-react) — ShopifyÔÇÖs product component library
+- [polygott](https://github.com/balupton-archive/polygott) — Base Docker image for the Repl.it evaluation server
+- [pwt.datepicker](https://github.com/balupton-archive/pwt.datepicker) — Javascript jalali calendar capable datepicker widget
+- [react-ios-switch](https://github.com/balupton-archive/react-ios-switch) — React switch component http://clariussystems.github.io/react-ios-switch
+- [react-player](https://github.com/balupton-archive/react-player) — A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion
+- [Release](https://github.com/balupton-archive/Release) — Node.js Release Working Group
+- [remove-github-forks](https://github.com/balupton-archive/remove-github-forks) — Clean your useless GitHub forks
+- [rtc.io-website](https://github.com/balupton-archive/rtc.io-website) — DOCS: Main rtc.io website and docs
+- [Scaffold](https://github.com/balupton-archive/Scaffold) — CSS Pre-Processor built with PHP.
+- [Semantic-UI](https://github.com/balupton-archive/Semantic-UI) — Semantic empowers designers and developers by creating a shared vocabulary for UI.
+- [semver-compare](https://github.com/balupton-archive/semver-compare) — compare two semver version strings, returning -1, 0, or 1
+- [serve-handler](https://github.com/balupton-archive/serve-handler) — The foundation of `serve` and static deployments on Now
+- [shields.io](https://github.com/balupton-archive/shields.io) — A legible & concise status badge solution for third-party codebase services.
+- [slackin](https://github.com/balupton-archive/slackin) — Public Slack organizations made easy
+- [socket.io](https://github.com/balupton-archive/socket.io) — Realtime application framework for Node.JS, with HTML5 WebSockets and cross-browser fallbacks support.
+- [static-site-generators](https://github.com/balupton-archive/static-site-generators) — A mini-review of static site generators
+- [Static-Site-Generators-1](https://github.com/balupton-archive/Static-Site-Generators-1) — A definitive list of tools for generating static websites.
+- [stemn-frontend](https://github.com/balupton-archive/stemn-frontend) — ­ƒöº Source code for the Stemn Website and Desktop app
+- [stylus](https://github.com/balupton-archive/stylus) — Expressive, robust, feature-rich CSS language built for nodejs
+- [superlogin](https://github.com/balupton-archive/superlogin) — Powerful authentication for APIs and single page apps using the CouchDB ecosystem which supports a variety of providers.
+- [systemjs](https://github.com/balupton-archive/systemjs) — Universal dynamic module loader
+- [thanks](https://github.com/balupton-archive/thanks) — ­ƒÖî Give thanks to the open source maintainers you depend on! Ô£¿
+- [the-mason-jar](https://github.com/balupton-archive/the-mason-jar) — Home-crafted, open-source cocktails & accoutrements.
+- [to-typescript](https://github.com/balupton-archive/to-typescript) — VS Code extension to convert JavaScript and CoffeeScript to TypeScript
+- [tomahawk](https://github.com/balupton-archive/tomahawk) — Tomahawk, the social music player app (Qt / C++)
+- [tracing-framework](https://github.com/balupton-archive/tracing-framework) — Web Tracing Framework libraries and extensions.
+- [travis-api](https://github.com/balupton-archive/travis-api) — The public Travis API
+- [trpc](https://github.com/balupton-archive/trpc) — ­ƒºÖÔÇìÔÖÇ´©Å  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. 
+- [vault](https://github.com/balupton-archive/vault) — A tool for secrets management, encryption as a service, and privileged access management
+- [vscode-theme-onelight](https://github.com/balupton-archive/vscode-theme-onelight) — VSCode Theme based on Atom's One Light theme
+- [welcome](https://github.com/balupton-archive/welcome) — Information on the GitHub maintainer community
+- [www](https://github.com/balupton-archive/www) — krypt.co's website
+- [www-the-mason-jar](https://github.com/balupton-archive/www-the-mason-jar) — A front-end to the primary repo.
+- [www.gittip.com](https://github.com/balupton-archive/www.gittip.com) — Gittip is a way to give money every week to people and teams you believe in.
+- [zepto](https://github.com/balupton-archive/zepto) — Zepto.js is a minimalist JavaScript library for modern browsers, with a jQuery-compatible API
