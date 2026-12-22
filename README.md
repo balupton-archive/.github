@@ -1,34 +1,56 @@
-# balupton-archive
+# balupton-archive maintenance
 
-This organization preserves archived personal repositories from [@balupton](https://github.com/balupton) that are no longer maintained or needed as showcases. All repositories here are archived read-only.
+This repository hosts the organization profile and maintenance materials for [`balupton-archive`](https://github.com/balupton-archive). The public summary is in [`profile/README.md`](./profile/README.md); detailed state reports live in [`reports/`](./reports).
 
-## Current state
+## Archive state
 
-As of 2026-12-22:
+- Archived repositories are read-only. They stay readable and cloneable, and keep their history, releases, tags, and issue records.
+- GitHub redirects old repository URLs after a transfer. Do not delete an archived repository when it is the only surviving copy of a rewritten, reset, or deleted origin, or when it contains unique commits.
+- Keep repository replacement references in the archived repository description.
+- Keep [`profile/README.md`](./profile/README.md), [`README.md`](./README.md), and [`reports/`](./reports) aligned when the archive state changes.
 
-- **134 archived repositories**: 127 archived forks and 7 archived personal repositories.
-- `balupton` retains **27 repositories**: 26 non-forks and 1 fork, [`balupton/developer-community-projects`](https://github.com/balupton/developer-community-projects), kept because it has an active PR.
-- [`balupton-archive/cloud9`](https://github.com/balupton-archive/cloud9) has no fork parent anymore. Treat it as an archival record for the removed origin.
-- Some archived forks preserve pre-rewrite or pre-reset upstream history that no longer exists in their parent, for example `Semantic-UI`, `newww`, `docs-1`, `neompd`, `now-desktop`, and `cson-parser`. Keep these as archival mirrors.
-- Replacement notes live in archived repository descriptions where applicable. For example, [`balupton-archive/littlesnitch-filters`](https://github.com/balupton-archive/littlesnitch-filters) names [`bevry-labs/filters`](https://github.com/bevry-labs/filters) as its replacement.
+## Archive another repository
 
-## Persistence and maintenance
-
-Archived repositories stay readable and cloneable, and keep their history, releases, tags, and issue records. GitHub redirects old repository URLs after a transfer. Do not delete an archived repository when it is the only surviving copy of a rewritten, reset, or deleted origin, or when it contains unique commits.
-
-To archive another repository:
-
-1. Check upstream usage, forks, clones, PRs and issues that reference it, and unique commits authored by the relevant maintainers.
+1. Check upstream usage, forks, clones, PRs, issues that reference it, and unique commits authored by the relevant maintainers.
 2. Check whether the origin still exists and whether a replacement project exists.
-3. Close or supersede open PRs with accurate comments that describe what happened.
-4. Transfer the repository to this organization and archive it:
+3. Close or supersede open PRs with accurate comments. Use the `assisted-by` trailer for agent-authored comments.
+4. Transfer the repository to `balupton-archive` and archive it. You can use [`scripts/archive-repos.mjs`](./scripts/archive-repos.mjs):
 
     ```sh
-    gh api -X POST repos/balupton/<repo>/transfer -f new_owner=balupton-archive
-    gh api -X PATCH repos/balupton-archive/<repo> -F archived=true
+    GH_TOKEN="$(gh auth token)" node scripts/archive-repos.mjs balupton/<repo>
     ```
 
-5. Add a replacement reference to the repository description when a successor project exists.
-6. Update the archive counts and notes in this README.
+5. Add a replacement reference to the archived repository description when a successor exists.
+6. Update the reports and counts:
 
-This `.github` repository holds the organization profile at [`profile/README.md`](profile/README.md). Keep it and [`README.md`](README.md) aligned when state changes.
+    ```sh
+    node scripts/audit-archive.mjs
+    ```
+
+## Helper scripts
+
+- [`scripts/archive-repos.mjs`](./scripts/archive-repos.mjs) — transfer repositories to `balupton-archive` and archive them. Accepts `owner/repo` arguments or `--file <path>` with one repository per line. Supports `--dry-run`.
+- [`scripts/audit-archive.mjs`](./scripts/audit-archive.mjs) — list unarchived repositories, missing origins, archived counts, and repositories retained on `balupton`. Supports `--json`.
+- [`scripts/audit-forks.mjs`](./scripts/audit-forks.mjs) — inspect `balupton` forks: parent, default-branch compare state, unique commits authored by `balupton`, stale status, and missing origins.
+
+All scripts use `GH_TOKEN`, or fall back to `gh auth token`. They require Node.js 18 or later.
+
+## Reports
+
+- [`reports/archive-state.md`](./reports/archive-state.md) — current state and migration notes.
+- [`reports/archived-repositories.md`](./reports/archived-repositories.md) — archived repository list.
+- [`reports/retained-balupton-repos.md`](./reports/retained-balupton-repos.md) — repositories still on `balupton`.
+
+<!-- LICENSE/ -->
+
+## License
+
+Unless stated otherwise all works are:
+
+- Copyright &copy; [Benjamin Lupton](https://balupton.com)
+
+and licensed under:
+
+- [Reciprocal Public License 1.5](http://spdx.org/licenses/RPL-1.5.html)
+
+<!-- /LICENSE -->
